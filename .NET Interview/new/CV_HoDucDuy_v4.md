@@ -8,14 +8,14 @@ LinkedIn: [Duy Ho Duc](https://www.linkedin.com/in/duyhoduc) | GitHub: [github.c
 
 ### **PROFESSIONAL SUMMARY**
 
-Results-driven **.NET Software Engineer** with over 4 years of hands-on experience in designing, developing, and maintaining scalable web applications and RESTful APIs using .NET Core, C#, and MSSQL. Experienced in optimizing database performance, integrating complex third-party APIs, and delivering high-quality software.
+Results-driven **Full-stack .NET Software Engineer** with over 4 years of hands-on experience in designing, developing, and maintaining scalable web applications and RESTful APIs using .NET Core, C#, and React. Experienced in optimizing database performance, integrating complex third-party APIs, and delivering high-quality software.
 
 ---
 
 ### **TECHNICAL SKILLS**
 
 - **Programming Languages:** C#, TypeScript, JavaScript, SQL
-- **Frameworks & Tech Stack:** .NET Core, .NET Framework, ASP.NET MVC, Entity Framework Core
+- **Frameworks & Tech Stack:** .NET Core, .NET Framework, ASP.NET MVC, Entity Framework Core, React.js
 - **Databases:** MSSQL, PostgreSQL
 - **Web Services & APIs:** RESTful APIs, Third-party API Integration, Modular Monolith
 - **Testing & Tools:** Selenium, SpecFlow, Automated Testing, Postman

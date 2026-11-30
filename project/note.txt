@@ -1,0 +1,44 @@
+GOOGLE_ALLOWED_DOMAIN=google.com
+INITIAL_ADMIN_EMAIL=duy123a@gmail.com
+GOOGLE_CLIENT_ID=667835238347-b0frmbfu3peiqmhgjh1u6ubreqlg9ccd.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=
+GOOGLE_REDIRECT_URL=http://localhost:4000/callback
+
+docker compose --env-file .env -f docker-compose.yml -f docker-compose.local.yml up --build
+
+docker exec amta01-local-api-1 php artisan db:seed
+
+docker inspect <api_container_name> --format '{{json .State.Health}}'
+
+docker compose up -d --force-recreate
+
+
+-------------------------------
+
+Real website
+
+deha.support@anhminhvn.com
+
+Project để ở
+
+/home
+
+
+-------------------------------
+
+Mysql
+
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=amta01
+DB_USERNAME=amta01
+DB_PASSWORD=amta01@2026
+
+
+--------------------------------
+
+ssh
+
+ssh -i anhminh_prd root@157.230.33.223
+gK9Ijn*6@vI$SPI
+
