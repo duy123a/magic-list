@@ -40,15 +40,6 @@ DB_DATABASE=amta01
 DB_USERNAME=amta01
 DB_PASSWORD=amta01@2026
 
-
---------------------------------
-
-ssh
-
-ssh -i anhminh_prd root@157.230.33.223
-gK9Ijn*6@vI$SPI
-
-
 ---------------------------------
 
 API
@@ -73,4 +64,27 @@ docker exec amta01-local-api-1 chown www-data:www-data /var/www/html/storage/log
 
   
 Fail login case, due to root write the log first then the app (www-data) try to write it
+
+
+-------------------------------
+
+Build
+
+Truy cập folder docker tại nhánh main 
+
+- Chạy lệnh: ./local-deploy.sh prod 
+
+*Lưu ý: Cần chờ chạy xong, không báo bất kỳ lỗi nào. 
+
+SSH vào server Production
+
+ssh -i anhminh_prd root@157.230.33.223
+gK9Ijn*6@vI$SPI
+
+- Truy cập thư mục docker: cd /home/amta01/docker 
+
+- Chạy lệnh: ./server-deploy.sh prod 
+
+Lưu ý: Script đã tự động chạy migrate, nếu cần chạy cmd khác truy cập container api qua lệnh: docker exec -it amta01-prod-api-1 bash 
+Local: docker exec -it amta01-local-api-1 bash 
 
